@@ -15,10 +15,10 @@ require-command() {
 update-tools() {
 	pushd "$_project_root"
 
-	require-command asdf
+	require-command mise
 
-	asdf install nodejs latest:24
-	asdf set nodejs latest:24
+	mise upgrade --bump --pin \
+		nodejs@24
 
 	popd
 }
